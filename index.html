@@ -7,6 +7,15 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.bird{animation:none}}
 nav{margin-block:0}
 @media(min-width:761px) and (max-aspect-ratio:6/5){#scene{height:83%;top:auto;left:-16%;width:116%}header:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#111229 18%,transparent 44%),linear-gradient(90deg,#11122999,transparent 70%)}}
+
+#spirit{position:absolute;left:73%;top:49%;transform:translate(-50%,-50%);width:min(43vw,560px,65vh);text-align:center;isolation:isolate}
+#spirit canvas{position:relative;z-index:auto;display:block;width:100%;height:auto;aspect-ratio:1;pointer-events:auto;touch-action:none;cursor:grab;filter:drop-shadow(0 13px 17px #230f3980)}
+#spirit canvas:active{cursor:grabbing}
+#spirit canvas:focus-visible{outline:2px solid #fff4c3;border-radius:50%}
+#spirit:before{content:"";position:absolute;inset:6%;border-radius:50%;border:1px solid #fff4cc80;background:radial-gradient(circle,#ffe5b577 0%,#ffbca42a 63%,#ffb18855 70%);box-shadow:0 0 46px #ffa87850,inset 0 0 36px #ffcf8477}
+#spirit small{display:inline-block;white-space:nowrap;padding:6px 12px;background:#171326cb;border-radius:22px;font-size:10px;color:#fff4de;letter-spacing:1.3px}
+@media(max-width:760px){#spirit{left:50%;top:auto;bottom:64px;transform:translateX(-50%);width:min(95vw,356px)}header{min-height:880px}}
+@media(max-width:365px){#spirit{bottom:72px}header{min-height:840px}}
 </style><body id="top"><header><svg id="scene" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
 <defs>
 <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#121532"/><stop offset=".32" stop-color="#745384"/><stop offset=".49" stop-color="#fb7e78"/><stop offset=".61" stop-color="#ffd395"/><stop offset="1" stop-color="#322342"/></linearGradient>
@@ -22,7 +31,7 @@ nav{margin-block:0}
 <nav><b>NG<em>.</em></b><div><a href="#work">Work</a><a href="#skills">About</a><a href="#contact">Contact</a><a href="https://github.com/Nikhil00211">GitHub <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 14L14 2M3 2H14V13" stroke="currentColor" stroke-width="1.7" fill="none"/></svg></a></div></nav>
 <div class="intro"><small>Open to work · Bengaluru, India</small><h1>Nikhil G<em>.</em></h1>
 <p>I’m a final-year cybersecurity student. I build web apps, test how they fail and write tools to catch problems early.</p>
-<div class="buttons"><a href="#work">View projects ↓</a><a href="#contact">Get in touch</a></div></div><button id="motion">Pause motion</button></header>
+<div class="buttons"><a href="#work">View projects ↓</a><a href="#contact">Get in touch</a></div></div><button id="motion">Pause motion</button><div id="spirit"><canvas width="600" height="600" tabindex="0" role="button" aria-label="3D fox spirit. Drag or press left and right to turn, tap or press Enter to spin, Home to reset."></canvas><small>Drag to rotate · Tap to spin</small></div></header>
 <main><section id="work"><small>01 / GitHub</small><h2>Selected projects</h2><div class="grid"><a class="card" style="--t:#ff957c" href="https://github.com/Nikhil00211/good-bad-analyzer"><div class="art"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M2 55H31L42 26 52 76 67 10 76 55H98"/></svg></div><div class="copy"><small>FastAPI · React</small><h3>Nexus Monitor <span><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 14L14 2M3 2H14V13" stroke="currentColor" stroke-width="1.7" fill="none"/></svg></span></h3><p>I built a dashboard that separates active machine alerts from resolved ones using simulated sensor readings.</p></div></a><a class="card" style="--t:#c2a6ff" href="https://github.com/Nikhil00211/OWASP-Vulnerability-Scanner"><div class="art"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 5L84 18V43Q84 74 50 92Q16 74 16 43V18Z M34 47L46 59 68 34"/></svg></div><div class="copy"><small>JavaScript · OWASP</small><h3>Web security scanner <span><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 14L14 2M3 2H14V13" stroke="currentColor" stroke-width="1.7" fill="none"/></svg></span></h3><p>Paste an HTML or JavaScript snippet to see potential security risks, why they matter and how to address them.</p></div></a><a class="card" style="--t:#7ce1d9" href="https://github.com/Nikhil00211/Nikhil00211/tree/main/qa-projects/saucedemo-login"><div class="art"><svg viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="13" width="88" height="74" rx="8"/><path d="M7 32H93 M18 23H23 M29 23H34 M33 58L45 70 69 46"/></svg></div><div class="copy"><small>Python · Playwright</small><h3>SauceDemo QA <span><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 14L14 2M3 2H14V13" stroke="currentColor" stroke-width="1.7" fill="none"/></svg></span></h3><p>Three browser tests check how the same login form handles valid credentials, a locked account and a wrong password.</p></div></a><a class="card" style="--t:#ffcb85" href="https://github.com/Nikhil00211/hubspot-deals-etl"><div class="art"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M10 12H90L59 50V79L41 88V50Z M25 28H75"/></svg></div><div class="copy"><small>Flask-RESTX · dlt · PostgreSQL</small><h3>HubSpot Deals ETL <span><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 14L14 2M3 2H14V13" stroke="currentColor" stroke-width="1.7" fill="none"/></svg></span></h3><p>A pipeline that takes deal records from HubSpot into PostgreSQL for analysis.</p></div></a><a class="card" style="--t:#89baff" href="https://github.com/Nikhil00211/MutualFundAnalytics"><div class="art"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 76V54 M35 76V39 M59 76V51 M82 76V22 M5 88H93 M10 39L35 22 57 34 85 7"/></svg></div><div class="copy"><small>Python · pandas · SQL</small><h3>Mutual Fund Analytics <span><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 14L14 2M3 2H14V13" stroke="currentColor" stroke-width="1.7" fill="none"/></svg></span></h3><p>I checked fund IDs against a master list to catch records that would silently disappear during a database join.</p></div></a><a class="card" style="--t:#ff99b9" href="https://github.com/Nikhil00211/Habit-Quest"><div class="art"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 7L63 35 94 38 71 59 77 91 50 75 23 91 29 59 6 38 37 35Z"/></svg></div><div class="copy"><small>Flask · JavaScript</small><h3>Habit Quest <span><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 14L14 2M3 2H14V13" stroke="currentColor" stroke-width="1.7" fill="none"/></svg></span></h3><p>A habit tracker that turns everyday routines into challenges with rewards.</p></div></a></div></section>
 <section class="row" id="skills"><div><small>02 / About me</small><h2>Behind the code</h2><p>I’m studying cybersecurity at A.P.S. College of Engineering in Bengaluru and expect to graduate in April 2027.</p></div><div><p>My team won first place at Hack-4-Mini 2.0 with a web security scanner. At Bluestock Fintech, I worked on SQL schemas and data pipelines for mutual fund analytics.</p><br><p>I use Python and JavaScript most often, with React, Flask, FastAPI, PostgreSQL and Playwright.</p></div></section>
 <section id="contact"><small>03 / Contact</small><h2>Let’s talk<em>.</em></h2><p>I’m available for internships and entry-level roles in cybersecurity, software development and testing.</p><div class="buttons"><a href="mailto:nikhil.gsnaik@gmail.com">nikhil.gsnaik@gmail.com</a><a href="https://www.linkedin.com/in/nikhil-g-b723072a5">LinkedIn <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 14L14 2M3 2H14V13" stroke="currentColor" stroke-width="1.7" fill="none"/></svg></a><a href="https://github.com/Nikhil00211">GitHub <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 14L14 2M3 2H14V13" stroke="currentColor" stroke-width="1.7" fill="none"/></svg></a></div></section></main>
@@ -57,4 +66,144 @@ function sync(){
 button.onclick=()=>{playing=!playing;sync()};media.onchange=()=>{playing=!media.matches;sync()};
 new IntersectionObserver(([e])=>{visible=e.isIntersecting;sync()}).observe(canvas);
 addEventListener('resize',size);size();sync()
+
+// A small articulated spirit, modeled from parametric surfaces in local space.
+;(()=>{
+const stage=document.getElementById('spirit'),view=stage.querySelector('canvas'),gl=view.getContext('webgl',{alpha:true,antialias:true,premultipliedAlpha:false});
+if(!gl){ stage.hidden=true; return }
+const program=gl.createProgram();
+function shader(kind,src){
+ const sh=gl.createShader(kind);gl.shaderSource(sh,src);gl.compileShader(sh);
+ if(!gl.getShaderParameter(sh,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(sh));
+ gl.attachShader(program,sh)
+}
+shader(gl.VERTEX_SHADER,`
+attribute vec3 pos,normal,color;
+attribute float joint;
+uniform vec4 pose;
+uniform vec4 anim;
+varying vec3 tint,n;
+mat2 turn(float a){return mat2(cos(a),sin(a),-sin(a),cos(a));}
+void main(){
+ vec3 p=pos; n=normal;tint=color;
+ if(joint==3.){p.y=.18+(p.y-.18)*anim.x;}
+ if(joint==1.||joint==3.){
+ p.xy=turn(pose.z)*(p.xy-vec2(0.,.1))+vec2(0.,.1);n.xy=turn(pose.z)*n.xy;
+ }
+ if(joint==2.){p.y+=anim.y*max(0.,-p.z-.12);p.x+=.11*anim.y*p.z;}
+ if(joint==4.){p.y+=anim.z*abs(p.x);}
+ p.xz=turn(pose.x)*p.xz;n.xz=turn(pose.x)*n.xz;
+ p.yz=turn(pose.y)*p.yz;n.yz=turn(pose.y)*n.yz;
+ p.y+=pose.w;
+ float d=6.-p.z;
+ gl_Position=vec4(p.xy*3.36,-p.z,d);
+}`);
+shader(gl.FRAGMENT_SHADER,`
+precision mediump float;
+varying vec3 tint,n;
+void main(){
+ vec3 N=normalize(n);
+ float l=dot(N,normalize(vec3(-.58,.81,.5)));
+ float edge=1.-max(0.,N.z);
+ vec3 shade=mix(vec3(.61,.54,.72),vec3(.87,.82,.88),smoothstep(-.35,-.32,l));
+ shade=mix(shade,vec3(1.,.99,.975),smoothstep(.12,.145,l));
+ vec3 light=tint*shade+vec3(1.,.56,.24)*pow(edge,3.)*.65;
+ light+=vec3(.12,.08,.04)*smoothstep(.88,.97,l);
+ gl_FragColor=vec4(light,1.);
+}`);
+gl.linkProgram(program);if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(program));
+gl.useProgram(program);
+const data=[],indices=[],pi=Math.PI,{sin,cos}=Math,cream='fff2d9',ink='261932',red='ed3646',gold='ffbc46';
+function shape(c,j,x,y,z,a,b,d,roll=0,tilt=0,taper=0,yaw=0){
+ const col=c.match(/../g).map(q=>parseInt(q,16)/255),start=data.length/10;
+ const m=a>.35?36:20,h=m/2;
+ function rotate(X,Y,Z){
+ let u=cos(roll)*X-sin(roll)*Y,v=sin(roll)*X+cos(roll)*Y,w=v*sin(tilt)+Z*cos(tilt);
+ return [u*cos(yaw)-w*sin(yaw),v*cos(tilt)-Z*sin(tilt),u*sin(yaw)+w*cos(yaw)]
+ }
+ for(let i=0;i<=h;i++)for(let k=0;k<=m;k++){
+ let t=i*pi/h,f=k*2*pi/m,U=sin(t)*cos(f),V=cos(t),W=sin(t)*sin(f),q=1-taper*V;
+ let P=rotate(a*U*q,b*V,d*W*q),N=rotate(U/a,(V*q+taper*(1-V*V))/b,W/d),len=Math.hypot(...N)||1;
+ data.push(P[0]+x,P[1]+y,P[2]+z,...N.map(v=>v/len),...col,j);
+ let n=start+i*(m+1)+k;
+ if(k<m&&i<h)indices.push(n,n+1,n+m+1,n+1,n+m+2,n+m+1);
+ }
+}
+// Tail and windblown scarf
+shape('ff8546',2,.77,-.67,-.65,.44,.82,.39,-.65,-.34,.27);
+shape(cream,2,1.12,-.19,-.85,.25,.46,.245,-.39,-.44,.66);
+shape('bc193e',2,-.83,-.54,-.63,.78,.129,.083,.24,.2,-.3,-.41);
+shape(red,2,-.94,-.41,-.54,.74,.132,.069,-.14,0,.5,.35);
+// Body, collar, bell and paws
+shape('24325d',0,0,-.81,0,.58,.61,.5);
+shape('364679',0,0,-.94,.07,.62,.41,.45);
+for(let s of [-1,1]){
+ shape(cream,0,s*.32,-1.29,.14,.218,.185,.275,-s*.25);
+ shape('273359',4,s*.55,-.77,.13,.239,.36,.247,s*.52);
+ shape(cream,4,s*.69,-.91,.24,.18,.2,.19,s*.36);
+ shape(gold,4,s*.62,-.83,.2,.227,.065,.245,s*.49);
+}
+shape('a81c40',0,0,-.495,.02,.759,.228,.64,-.09);
+shape(red,0,0,-.46,.12,.766,.18,.611,.08);
+shape(gold,0,0,-.713,.594,.185,.185,.168);
+shape('723341',0,0,-.754,.758,.033,.034,.015);
+shape('fff1a9',0,-.05,-.62,.73,.036,.026,.015);
+for(let s of [-1,1]){
+ shape('ffead1',1,s*.701,.945,-.06,.334,.59,.257,-s*.39,0,.8);
+ shape('712444',1,s*.728,.982,.071,.247,.433,.183,-s*.39,0,.81);
+ shape('ff7371',1,s*.733,.928,.133,.19,.335,.14,-s*.39,0,.78);
+ shape(cream,1,s*.818,.075,.014,.301,.182,.252,s*.27,0,.2);
+ shape(cream,1,s*.808,-.045,.02,.24,.153,.21,s*.04);
+}
+shape(cream,1,0,.27,0,1.013,.825,.819,0,0,.118);
+for(let s of [-1,1]){
+ let yaw=-s*.32;
+ shape(ink,3,s*.391,.18,.749,.151,.226,.071,-s*.13,0,0,yaw);
+ shape('de713b',3,s*.397,.117,.783,.12,.144,.052,-s*.13,0,0,yaw);
+ shape(ink,3,s*.387,.2,.805,.089,.135,.044,0,0,0,yaw);
+ shape('ffcc61',3,s*.4,.043,.807,.067,.023,.023,0,0,0,yaw);
+ shape('ffffff',3,s*.388-.04,.261,.854,.041,.046,.02);
+ shape('ffffff',3,s*.412,.17,.854,.017,.017,.012);
+ shape(ink,3,s*.51,.327,.714,.122,.026,.035,s*.46,0,0,yaw);
+ shape('ff8a7b',1,s*.575,-.073,.625,.133,.053,.037,-s*.15,.34,0,-s*.48);
+ shape(red,1,s*.655,.406,.592,.182,.046,.039,s*.69,-.18,0,-s*.68);
+ shape(red,1,s*.746,.289,.544,.133,.034,.044,s*.43,0,0,-s*.73);
+ shape('fff8e8',1,s*.102,-.077,.739,.171,.122,.097);
+ shape(ink,1,s*.05,-.108,.836,.061,.012,.013,s*(-.31));
+}
+shape(ink,1,0,-.036,.853,.072,.049,.042,0,0,-.46);
+shape(red,1,0,.666,.719,.072,.202,.04,0,-.53,.38);
+shape(gold,1,0,.494,.812,.04,.054,.018);
+function buffer(type,arr){gl.bindBuffer(type,gl.createBuffer());gl.bufferData(type,arr,gl.STATIC_DRAW)}
+buffer(gl.ARRAY_BUFFER,new Float32Array(data));buffer(gl.ELEMENT_ARRAY_BUFFER,new Uint16Array(indices));
+['pos','normal','color','joint'].forEach((key,i)=>{const id=gl.getAttribLocation(program,key);gl.enableVertexAttribArray(id);gl.vertexAttribPointer(id,i===3?1:3,gl.FLOAT,false,40,12*i)});
+gl.enable(gl.DEPTH_TEST);
+const pose=gl.getUniformLocation(program,'pose'),anim=gl.getUniformLocation(program,'anim');
+let yaw=.22,pitch=.015,angle=yaw,lean=pitch,drag=null,clock=0,previous=0,jump=0,raf=0;
+function tick(now){
+ raf=0;let dt=Math.min(50,now-previous)/1000;previous=now;
+ if(playing)clock+=dt;
+ jump=Math.max(0,jump-dt*1.45);
+ let t=clock,bounce=sin(jump*pi);
+ angle+=(yaw-angle)*.22;lean+=(pitch-lean)*.22;
+ gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+ gl.uniform4f(pose,angle+.09*sin(t*.83),lean+.038*cos(t*1.2),.054*sin(t*1.38)+bounce*.16,.065*sin(t*1.8)+bounce*.14);
+ gl.uniform4f(anim,1-.965*Math.pow(Math.max(0,cos(t*1.73+2)),150),.21*sin(t*2.1),bounce*.36,0);
+ gl.drawElements(gl.TRIANGLES,indices.length,gl.UNSIGNED_SHORT,0);
+ if(visible&&(playing||jump>0||Math.abs(angle-yaw)+Math.abs(lean-pitch)>.002))wake();
+}
+function wake(){if(!raf)raf=requestAnimationFrame(tick)}
+function resize(){view.width=view.height=Math.min(920,Math.round(view.clientWidth*Math.min(devicePixelRatio,2)));gl.viewport(0,0,view.width,view.height);wake()}
+function spin(){if(!playing||media.matches){yaw=.22;pitch=0;angle=yaw;lean=0}else{yaw+=2*pi;jump=1}wake()}
+view.onpointerdown=e=>{drag=[e.clientX,e.clientY,yaw,pitch];view.setPointerCapture(e.pointerId)};
+view.onpointermove=e=>{if(!drag)return;yaw=drag[2]+(drag[0]-e.clientX)*.014;pitch=Math.max(-.52,Math.min(.52,drag[3]+(e.clientY-drag[1])*.008));wake()};
+view.onpointerup=e=>{if(drag&&Math.hypot(e.clientX-drag[0],e.clientY-drag[1])<6)spin();drag=null};
+view.onpointercancel=()=>drag=null;
+view.onkeydown=e=>{if(['ArrowLeft','ArrowRight','Enter',' ','Home'].includes(e.key)){
+ e.preventDefault();if(e.key==='Home'){yaw=.22;pitch=0}else if(e.key.startsWith('Arrow'))yaw+=e.key==='ArrowRight'?-.4:.4;else spin();wake()
+}};
+button.addEventListener('click',wake);media.addEventListener('change',wake);
+new IntersectionObserver(()=>wake()).observe(stage);
+window.addEventListener('resize',resize);resize()
+})();
 </script></body></html>
