@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-4/y1XwlZYhfp8YmayakbFgXNlZDfICS3f2tgpu8jcYg='; style-src 'sha256-kmGGM5HieToAcjBYLbVazsmwEFWUzSLWbGwMI6Qu6qw='; img-src data:; font-src data:; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nikhil | Cybersecurity, Software & AI</title><meta name="description" content="Explore Nikhil’s security tools, machine monitoring dashboard, automation and analytics projects in Bengaluru."><!--Copyright 2020 The Anton Project Authors (https://github.com/googlefonts/AntonFont.git)
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-CRNAr1Bt7F12+/chA5M+LcsorOuQooVjE7EylIx4RCA='; style-src 'sha256-H/1+VJLABbOOtazLFwGsugvCpLuNG5mcV3FBeozrE6s='; img-src data:; font-src data:; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nikhil | Cybersecurity, Software & AI</title><meta name="description" content="Explore Nikhil’s security tools, machine monitoring dashboard, automation and analytics projects in Bengaluru."><!--Copyright 2020 The Anton Project Authors (https://github.com/googlefonts/AntonFont.git)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
@@ -254,7 +254,7 @@ nav .outline{padding:13px 24px;font-size:10px;color:#071835}.lead .outline{backg
 @media(max-width:800px){.wheel{width:90vw}.slide{border-radius:10px}.stage{padding-bottom:26px}.uiLabel{font-size:11px;margin:0 0 18px}}
 @media(prefers-reduced-motion:reduce){.uiDone{display:none}.slide .plot path{stroke-dashoffset:0}}
 
-</style></head><body>
+.cycleTrack{width:min(64vw,916px);height:3px;background:#bdd1ee;margin:18px auto -14px;overflow:hidden;border-radius:2px}.cycle{height:100%;background:#1769ee;transform:scaleX(0);transform-origin:left}@media(max-width:800px){.cycleTrack{width:90vw;margin-bottom:-7px}}@media(prefers-reduced-motion:reduce){.cycleTrack{display:none}}</style></head><body>
 <div class="meter"></div>
 <header id="home">
 <nav class="wrap"><a href="#home" class="mark" aria-label="Nikhil home"><svg viewBox="0 0 48 42" fill="currentColor"><path d="M2 40V2h9l25 26V2h10v38H36L12 15v25z"/><path fill="#4a91ff" d="M17 2h12v13Z"/></svg></a>
@@ -271,7 +271,7 @@ nav .outline{padding:13px 24px;font-size:10px;color:#071835}.lead .outline{backg
 <p>I study cybersecurity at A.P.S. College of Engineering in Bengaluru. My projects range from a web security scanner to Nexus Monitor, a dashboard that helps operators track machine warnings.</p><p>At hackathons I work with teammates on hardware and multi-agent AI. At home I like experimenting with PC hardware and building desktop tools like JARVIS.</p></div><button class="side right"></button></div><div id="activities" class="film" aria-label="Event and project photos"><div class="strip"></div></div>
 <div class="wrap story"><p>At the Snapdragon Multiverse Hackathon, our team took a multi-agent AI system from a sketch to a working prototype. I also led the ChandraNetra team at the Bharatiya Antariksh Hackathon and designed the document retrieval pipeline for CIVITAS AI at the NVIDIA Agentic AI Hackathon.</p><button class="under" id="cert">View my certificates ↗</button></div></section>
 <section id="work"><div class="wrap"><div class="micro">02 / Selected work</div><h2>Key projects</h2></div>
-<div class="stage" aria-label="Rotating project previews"><div class="wheel"></div></div>
+<div class="stage" aria-label="Rotating project previews"><div class="wheel"></div><div class="cycleTrack" aria-hidden="true"><div class="cycle"></div></div></div>
 <p class="uiLabel">Animated interface previews · Sample data</p><div class="wrap"><div class="tabs" aria-label="Select a project"></div>
 <div class="case"><div><div class="micro" id="stackName"></div><h3 id="projectName"></h3></div><div><p id="projectText"></p><button class="under" id="read">Explore project ↗</button></div></div>
 </div></section>
@@ -399,14 +399,14 @@ show(name,'<p>'+stack+'</p><div class="screen"></div><button id="enlarge">Enlarg
 $('#enlarge').onclick=()=>{$('#enlarge').textContent=$('.screen').classList.toggle('zoomed')?'Fit interface':'Enlarge interface'};function draw(){$('.screen').innerHTML=screens(i,mode);$('#demo').textContent=projects[i][mode?5:4]}
 $('#demo').onclick=()=>{mode=!mode;draw()};draw()
 }
-let epoch=performance.now(),reading=false,chosen=0,timer,visible=false,start
+let epoch=performance.now(),chosen=0,timer,visible=false,start
 function select(i){
 chosen=(i+6)%6;epoch=performance.now()
 all('.slide').forEach((b,k)=>{let n=(k-chosen+9)%6-3;b.classList.remove('result');b.dataset.pos=n;if(!n){b.querySelectorAll('svg *').forEach(el=>el.getAnimations().forEach(anim=>{anim.currentTime=0}))}b.tabIndex=n? -1:0;b.setAttribute('aria-hidden',!!n)})
 all('.tabs button').forEach((b,k)=>b.setAttribute('aria-pressed',k===chosen))
 let [name,path,tools,desc]=projects[chosen]
 $('#projectName').textContent=name;$('#stackName').textContent=tools;$('#projectText').textContent=desc
-clearInterval(timer);timer=setInterval(()=>{if(visible&&!media.matches&&!document.hidden&&!modal.open&&!reading&&!$('#work').querySelector(':focus-visible'))select(chosen+1)},5600)
+scheduleRotation()
 }
 projects.forEach(([name],i)=>{
 let b=button('.wheel',scene(i),()=>{if(i===chosen)story(i);else{select(i);b.blur()}})
@@ -414,7 +414,22 @@ b.className='slide';b.setAttribute('aria-label','Open '+name)
 button('.tabs',name,e=>{select(i);if(e.detail)e.currentTarget.blur()})
 })
 select(0)
-new IntersectionObserver(([e])=>{if(!visible&&e.isIntersecting)select(chosen);visible=e.isIntersecting;$('.stage').classList.toggle('idle',!visible)}).observe($('.stage'))
+function scheduleRotation(){
+ clearTimeout(timer)
+ const bar=$('.cycle')
+ bar.getAnimations().forEach(a=>a.cancel())
+ if(!visible||media.matches||document.hidden||modal.open)return
+ bar.animate([{transform:'scaleX(0)'},{transform:'scaleX(1)'}],{duration:5600,fill:'forwards'})
+ timer=setTimeout(()=>{if(visible&&!document.hidden&&!modal.open&&!media.matches)select(chosen+1)},5600)
+}
+function syncRotation(){
+ if(visible&&!document.hidden&&!modal.open)select(chosen)
+ else scheduleRotation()
+}
+new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;$('.stage').classList.toggle('idle',!visible);syncRotation()}).observe($('#work'))
+document.addEventListener('visibilitychange',syncRotation)
+modal.addEventListener('close',syncRotation)
+new MutationObserver(()=>{if(modal.open)scheduleRotation()}).observe(modal,{attributes:true,attributeFilter:['open']})
 $('.stage').ontouchstart=e=>start=e.touches[0].clientX
 $('.stage').ontouchend=e=>{let d=start-e.changedTouches[0].clientX;if(Math.abs(d)>48)select(chosen+Math.sign(d))}
 $('#read').onclick=()=>story(chosen);$('#fund').onclick=()=>story(4)
@@ -465,9 +480,9 @@ function stepUI(){
  }
 }
 setInterval(stepUI,140)
-media.addEventListener('change',()=>{if(media.matches)all('.slide').forEach(b=>b.classList.remove('result'));else select(chosen)})
-$('.case').addEventListener('mouseenter',()=>reading=true)
-$('.case').addEventListener('mouseleave',()=>reading=false)
+media.addEventListener('change',()=>{if(media.matches){scheduleRotation();all('.slide').forEach(b=>b.classList.remove('result'))}else select(chosen)})
+
+
 
 
 $('.timeline').insertAdjacentHTML('afterbegin','<svg aria-hidden="true" viewBox="0 0 100 800" preserveAspectRatio="none" class="trail"><path pathLength="1" d="M46 0 C160 110 -65 205 46 315 S-47 501 46 595 S-36 754 46 800" stroke="#327bff" stroke-width="10" fill="none"/></svg>')
