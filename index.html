@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-WU6Ty00qII1SnIQcd2e8hEVGK9Fk0bKcx5KfsOChsqY='; style-src 'sha256-YphnKWF8V1A7t8ZG/J5T3djLamwdmsHYOAh9bi/1VVg='; img-src data:; font-src data:; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nikhil | Cybersecurity, Software & AI</title><link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NiA0OCIgZmlsbD0ibm9uZSI+PHJlY3Qgd2lkdGg9IjU2IiBoZWlnaHQ9IjQ4IiByeD0iMTAiIGZpbGw9IiMwYjFhMzYiLz48cGF0aCBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iOCIgZD0iTTcgNDVWNUw0OCA0M1YzIi8+PHBhdGggc3Ryb2tlPSIjNDg5YmZmIiBzdHJva2Utd2lkdGg9IjUiIGQ9Ik0yMiA1TDM3IDE5TTE4IDI4TDM0IDQzIi8+PC9zdmc+"><!-- Devicon artwork: The MIT License (MIT)
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-n/4T71ImkcTCIbhvXZtLkOAd3xDefcQBpZ1tCRHjv5U='; style-src 'sha256-QBxQgCcJHnUW54wPZgMzsInYhUwTK2OT6ABayZ17MB8='; img-src data:; font-src data:; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nikhil | Cybersecurity, Software & AI</title><link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NiA0OCIgZmlsbD0ibm9uZSI+PHJlY3Qgd2lkdGg9IjU2IiBoZWlnaHQ9IjQ4IiByeD0iMTAiIGZpbGw9IiMwYjFhMzYiLz48cGF0aCBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iOCIgZD0iTTcgNDVWNUw0OCA0M1YzIi8+PHBhdGggc3Ryb2tlPSIjNDg5YmZmIiBzdHJva2Utd2lkdGg9IjUiIGQ9Ik0yMiA1TDM3IDE5TTE4IDI4TDM0IDQzIi8+PC9zdmc+"><!-- Devicon artwork: The MIT License (MIT)
 
 Copyright (c) 2015 konpa
 
@@ -894,6 +894,26 @@ dialog.gaming{width:min(94%,520px);padding:clamp(10px,3vw,22px);background:#1713
 .ladderGrid b{position:absolute;bottom:3px;left:1px;border:1px solid #171328;color:#171328;background:#e8d2ff;width:48%;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;z-index:1}
 .ladderGrid .piece1{left:51%;background:#ffaa8d}
 @media(max-height:540px){.cabinet{gap:7px;--board:min(100%,49svh)}.keys{width:100%}.hint{font-size:12px}.gaming .flex{margin-bottom:4px}.tray button{min-height:44px}.tray i{width:12px}}
+
+#work .gallery{grid-template-columns:repeat(4,minmax(0,1fr));align-items:stretch}
+#work .tile>span{flex-wrap:nowrap;line-height:1.2}
+#work .tile b{flex:none}
+@media(max-width:1023px){#work .gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px),(min-width:1024px) and (max-width:1200px){
+ #work .gallery{column-gap:clamp(9px,2.5vw,14px);row-gap:32px}
+ #work .tile{padding:4px;border-radius:12px}
+ #work .tile>span{padding:9px 4px 5px;letter-spacing:-.04em;font-size:clamp(12px,3.4vw,15px);min-height:39px}
+ #work .tile>span b{width:21px;font:18px/21px Arial}
+ #work .tile.reached>span b{box-shadow:0 0 0 2px #754aff}
+ #work .slide,#work .tile>img,#work .aether{border-radius:8px}
+ #work .aether{font-size:clamp(14px,4vw,19px)}
+}
+@media(max-width:620px){
+ #work .wrap{width:86%}
+ #work .gallery{margin-bottom:45px}
+ #work .tile:has([data-pos="0"]),#work .tile:hover{transform:translateY(-2px)}
+}
+@media(max-width:360px){#work .tile>span{font-size:11.5px;padding-inline:2px}#work .tile>span b{width:18px;font:16px/18px Arial}}
 </style></head><body>
 <div class="meter"></div>
 <header id="home">
@@ -1538,7 +1558,7 @@ skillRows.forEach(([label,ids],j)=>{
 function projectLift(){
  let rect=$('#work').getBoundingClientRect(),f=Math.min(1,Math.max(0,(innerHeight-rect.top)/(innerHeight*.82)))
  $('#backTitle').style.translate=media.matches?'none':'0 '+Math.round(-24*(1-f))+'px'
- all('.tile').forEach((el,i)=>{let r=el.getBoundingClientRect();let d=el.offsetTop+$('.gallery').getBoundingClientRect().top;let p=Math.min(1,Math.max(0,(innerHeight-d)/(innerHeight*.35)));el.style.translate=media.matches?'none':'0 '+Math.round((1-p)**2*(i%2?90:55))+'px'})
+ all('.tile').forEach((el,i)=>{let r=el.getBoundingClientRect();let d=el.offsetTop+$('.gallery').getBoundingClientRect().top;let p=Math.min(1,Math.max(0,(innerHeight-d)/(innerHeight*.35)));el.style.translate=media.matches?'none':'0 '+Math.round((1-p)**2*(innerWidth<621?16:(i%2?90:55)))+'px'})
 }
 let frameLift
 function lift(){if(!frameLift)frameLift=requestAnimationFrame(()=>{frameLift=0;projectLift()})}
